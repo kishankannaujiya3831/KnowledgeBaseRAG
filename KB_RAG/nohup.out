@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/home/EKRAUMJ/v7_vespa_rag/VoNR_RAG/KB_RAG/api.py", line 6, in <module>
+    from app import api_file
+  File "/home/EKRAUMJ/v7_vespa_rag/VoNR_RAG/KB_RAG/app.py", line 12, in <module>
+    from phoenix.config import get_env_host, get_env_port
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/phoenix/__init__.py", line 10, in <module>
+    from .session.client import Client
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/phoenix/session/client.py", line 33, in <module>
+    from phoenix.experiments.types import Dataset, Example, Experiment
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/phoenix/experiments/__init__.py", line 1, in <module>
+    from .functions import evaluate_experiment, run_experiment
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/phoenix/experiments/functions.py", line 65, in <module>
+    from phoenix.utilities.json import jsonify
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/phoenix/utilities/json.py", line 13, in <module>
+    from strawberry import UNSET
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/strawberry/__init__.py", line 7, in <module>
+    from . import experimental, federation, relay
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/strawberry/experimental/__init__.py", line 2, in <module>
+    from . import pydantic
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/strawberry/experimental/pydantic/__init__.py", line 1, in <module>
+    from .error_type import error_type
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/strawberry/experimental/pydantic/error_type.py", line 19, in <module>
+    from strawberry.experimental.pydantic._compat import (
+  File "/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/strawberry/experimental/pydantic/_compat.py", line 266, in <module>
+    from pydantic._internal._typing_extra import is_new_type
+ImportError: cannot import name 'is_new_type' from 'pydantic._internal._typing_extra' (/home/EKRAUMJ/local_llm/myEnv/lib/python3.10/site-packages/pydantic/_internal/_typing_extra.py)

@@ -1,0 +1,22 @@
+llm_model_mapping = {
+    "llama33_70b_f8": ["https://cognitive-solution-model-service.internal.ericsson.com/v1/chat/completions",30],
+    "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B": ["https://cognitive-solution-model-service.internal.ericsson.com/v1/chat/completions",30],
+    "deepseek-r1:8b": ["https://cognitive-solution-model-service.internal.ericsson.com/ollama/v1/chat/completions",30],
+    "deepseek-r1:14b": ["https://cognitive-solution-model-service.internal.ericsson.com/ollama/v1/chat/completions",30],       
+    "deepseek-r1:32b": ["https://cognitive-solution-model-service.internal.ericsson.com/ollama/v1/chat/completions",30],        
+    "llama3.2:3b": ["http://10.174.134.137:32125/api/generate",3],         
+    "llama3.2:1b": ["https://cognitive-solution-model-service.internal.ericsson.com/ollama/v1/chat/completions",3],         
+    "llama4:scout": ["https://cognitive-solution-model-service.internal.ericsson.com/ollama/v1/chat/completions",12],
+    "llama3:instruct":["http://10.174.134.137:32125/api/generate",15],  
+    "phi4-reasoning:latest": ["http://10.174.134.137:32125/api/generate",20],    
+    "gemma3:27b": ["http://10.174.134.137:32125/api/generate",30],
+    "llama3.2-vision:latest": ["http://10.174.134.137:32125/api/generate",15],
+    "gemma3:12b": ["http://10.174.134.137:32125/api/generate",10],
+    "deepseek-r1:latest":["http://10.174.134.137:32125/api/generate",3],
+    "qwen2.5:32b":["http://10.174.134.137:32125/api/generate",30],
+    "llama3:latest":["http://10.174.134.137:32125/api/generate",3],
+    "llama3.1:latest":["http://10.174.134.137:32125/api/generate",3],
+    "nexusraven:latest":["http://10.174.134.137:32125/api/generate",10],
+    "phi3:latest":["http://10.174.134.137:32125/api/generate",3],
+    "llama3:8b":["http://10.174.134.137:32125/api/generate",4]
+}
